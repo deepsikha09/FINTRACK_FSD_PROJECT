@@ -1,0 +1,61 @@
+notification_id,user_id,plan_id,transaction_id,alert_type,title,message,is_read,created_at
+1,1,1,7,BUDGET_100,Budget Limit Exceeded: Overall Monthly Budget (Oct),"Spending reached 104% of your INR 22,000 monthly cap for Overall Monthly Budget (Oct).",1,2026-10-12T19:00:00
+2,1,2,13,BUDGET_80,80% Budget Warning: Food & Dining Limit,"You have used 83% of your INR 5,000 limit for Food & Dining Limit.",1,2026-10-13T19:00:00
+3,1,3,21,BUDGET_80,80% Budget Warning: Festive Shopping Cap,"You have used 83% of your INR 6,000 limit for Festive Shopping Cap.",1,2026-10-14T19:00:00
+4,2,4,8,BUDGET_100,Budget Limit Exceeded: Overall Monthly Budget (Nov),"Spending reached 104% of your INR 24,000 monthly cap for Overall Monthly Budget (Nov).",1,2026-11-15T19:00:00
+5,2,5,14,BUDGET_80,80% Budget Warning: Food & Dining Limit,"You have used 83% of your INR 4,500 limit for Food & Dining Limit.",1,2026-11-16T19:00:00
+6,2,6,22,BUDGET_80,80% Budget Warning: Transport & Metro Cap,"You have used 83% of your INR 2,500 limit for Transport & Metro Cap.",1,2026-11-17T19:00:00
+7,3,7,134,BUDGET_100,Budget Limit Exceeded: Overall Monthly Budget (Aug),"Spending reached 104% of your INR 19,000 monthly cap for Overall Monthly Budget (Aug).",1,2026-08-18T19:00:00
+8,3,8,135,BUDGET_80,80% Budget Warning: Groceries Monthly Limit,"You have used 83% of your INR 4,000 limit for Groceries Monthly Limit.",1,2026-08-19T19:00:00
+9,4,9,120,BUDGET_80,80% Budget Warning: Food & Dining Limit,"You have used 83% of your INR 4,800 limit for Food & Dining Limit.",1,2026-10-20T19:00:00
+10,4,10,129,BUDGET_100,Budget Limit Exceeded: Shopping Monthly Limit,"Spending reached 104% of your INR 5,500 monthly cap for Shopping Monthly Limit.",1,2026-10-21T19:00:00
+11,5,11,127,BUDGET_80,80% Budget Warning: Overall Monthly Budget (Nov),"You have used 83% of your INR 28,000 limit for Overall Monthly Budget (Nov).",1,2026-11-22T19:00:00
+12,5,12,131,BUDGET_80,80% Budget Warning: Entertainment Monthly Cap,"You have used 83% of your INR 3,000 limit for Entertainment Monthly Cap.",1,2026-11-23T19:00:00
+13,6,13,115,BUDGET_100,Budget Limit Exceeded: Food & Dining Limit,"Spending reached 104% of your INR 4,200 monthly cap for Food & Dining Limit.",1,2026-12-24T19:00:00
+14,6,14,124,BUDGET_80,80% Budget Warning: Groceries Monthly Limit,"You have used 83% of your INR 3,800 limit for Groceries Monthly Limit.",1,2026-12-25T19:00:00
+15,7,15,117,BUDGET_80,80% Budget Warning: Overall Monthly Budget (Oct),"You have used 83% of your INR 26,000 limit for Overall Monthly Budget (Oct).",1,2026-10-26T19:00:00
+16,8,16,138,BUDGET_100,Budget Limit Exceeded: Shopping Monthly Limit,"Spending reached 104% of your INR 5,000 monthly cap for Shopping Monthly Limit.",1,2026-10-12T19:00:00
+17,1,1,27,BUDGET_80,80% Budget Warning: Overall Monthly Budget (Oct),"You have used 83% of your INR 22,000 limit for Overall Monthly Budget (Oct).",0,2026-10-13T19:00:00
+18,1,2,35,BUDGET_80,80% Budget Warning: Food & Dining Limit,"You have used 83% of your INR 5,000 limit for Food & Dining Limit.",0,2026-10-14T19:00:00
+19,1,3,41,BUDGET_100,Budget Limit Exceeded: Festive Shopping Cap,"Spending reached 104% of your INR 6,000 monthly cap for Festive Shopping Cap.",0,2026-10-15T19:00:00
+20,2,4,28,BUDGET_80,80% Budget Warning: Overall Monthly Budget (Nov),"You have used 83% of your INR 24,000 limit for Overall Monthly Budget (Nov).",0,2026-11-16T19:00:00
+21,2,5,36,BUDGET_80,80% Budget Warning: Food & Dining Limit,"You have used 83% of your INR 4,500 limit for Food & Dining Limit.",0,2026-11-17T19:00:00
+22,2,6,42,BUDGET_100,Budget Limit Exceeded: Transport & Metro Cap,"Spending reached 104% of your INR 2,500 monthly cap for Transport & Metro Cap.",0,2026-11-18T19:00:00
+23,3,7,140,BUDGET_80,80% Budget Warning: Overall Monthly Budget (Aug),"You have used 83% of your INR 19,000 limit for Overall Monthly Budget (Aug).",0,2026-08-19T19:00:00
+24,3,8,142,BUDGET_80,80% Budget Warning: Groceries Monthly Limit,"You have used 83% of your INR 4,000 limit for Groceries Monthly Limit.",0,2026-08-20T19:00:00
+25,4,9,160,BUDGET_100,Budget Limit Exceeded: Food & Dining Limit,"Spending reached 104% of your INR 4,800 monthly cap for Food & Dining Limit.",0,2026-10-21T19:00:00
+26,1,17,,GOAL_MILESTONE,Savings Milestone (50%): Buy Laptop (Dell/Mac),"Great progress! Your 'Buy Laptop (Dell/Mac)' goal has reached 50% of INR 60,000.",1,2026-01-10T10:30:00
+27,1,18,,GOAL_MILESTONE,Savings Milestone (25%): Emergency Medical Fund,"Great progress! Your 'Emergency Medical Fund' goal has reached 25% of INR 25,000.",1,2026-02-10T10:30:00
+28,2,19,,GOAL_MILESTONE,Savings Milestone (100%): Kochi to Munnar Trip,"Great progress! Your 'Kochi to Munnar Trip' goal has reached 100% of INR 15,000.",1,2026-03-10T10:30:00
+29,3,20,,GOAL_MILESTONE,Savings Milestone (25%): GATE & Certification Prep Fund,"Great progress! Your 'GATE & Certification Prep Fund' goal has reached 25% of INR 18,000.",1,2026-04-10T10:30:00
+30,4,21,,GOAL_MILESTONE,Savings Milestone (50%): Chennai Parents Anniversary Gift,"Great progress! Your 'Chennai Parents Anniversary Gift' goal has reached 50% of INR 20,000.",1,2026-05-10T10:30:00
+31,5,22,,GOAL_MILESTONE,Savings Milestone (75%): Jaipur Two-Wheeler Downpayment,"Great progress! Your 'Jaipur Two-Wheeler Downpayment' goal has reached 75% of INR 45,000.",1,2026-06-10T10:30:00
+32,6,23,,GOAL_MILESTONE,Savings Milestone (75%): Home Ergonomic Desk Setup,"Great progress! Your 'Home Ergonomic Desk Setup' goal has reached 75% of INR 22,000.",1,2026-07-10T10:30:00
+33,7,24,,GOAL_MILESTONE,Savings Milestone (25%): Higher Studies Application Fee,"Great progress! Your 'Higher Studies Application Fee' goal has reached 25% of INR 35,000.",1,2026-08-10T10:30:00
+34,8,25,,GOAL_MILESTONE,Savings Milestone (100%): Kolkata Durga Puja Family Fund,"Great progress! Your 'Kolkata Durga Puja Family Fund' goal has reached 100% of INR 12,000.",1,2026-09-10T10:30:00
+35,9,26,,GOAL_MILESTONE,Savings Milestone (50%): Hyderabad Gaming Monitor,"Great progress! Your 'Hyderabad Gaming Monitor' goal has reached 50% of INR 28,000.",0,2026-10-10T10:30:00
+36,1,17,,GOAL_MILESTONE,Savings Milestone (50%): Buy Laptop (Dell/Mac),"Great progress! Your 'Buy Laptop (Dell/Mac)' goal has reached 50% of INR 60,000.",0,2026-11-10T10:30:00
+37,1,18,,GOAL_MILESTONE,Savings Milestone (50%): Emergency Medical Fund,"Great progress! Your 'Emergency Medical Fund' goal has reached 50% of INR 25,000.",0,2026-01-10T10:30:00
+38,2,19,,GOAL_MILESTONE,Savings Milestone (100%): Kochi to Munnar Trip,"Great progress! Your 'Kochi to Munnar Trip' goal has reached 100% of INR 15,000.",0,2026-02-10T10:30:00
+39,3,20,,GOAL_MILESTONE,Savings Milestone (75%): GATE & Certification Prep Fund,"Great progress! Your 'GATE & Certification Prep Fund' goal has reached 75% of INR 18,000.",0,2026-03-10T10:30:00
+40,4,21,,GOAL_MILESTONE,Savings Milestone (75%): Chennai Parents Anniversary Gift,"Great progress! Your 'Chennai Parents Anniversary Gift' goal has reached 75% of INR 20,000.",0,2026-04-10T10:30:00
+41,1,27,,RECURRING_REMINDER,Recurring Posted: Monthly Internship Stipend,"Scheduled monthly rule 'Monthly Internship Stipend' (INR 22,000) processed.",1,2026-01-05T08:05:00
+42,1,28,,RECURRING_REMINDER,Recurring Posted: Bengaluru PG Hostel Rent,"Scheduled monthly rule 'Bengaluru PG Hostel Rent' (INR 9,500) processed.",1,2026-02-05T08:05:00
+43,2,29,,RECURRING_REMINDER,Recurring Posted: Junior Developer Salary,"Scheduled monthly rule 'Junior Developer Salary' (INR 42,000) processed.",1,2026-03-05T08:05:00
+44,2,30,,RECURRING_REMINDER,Recurring Posted: Airtel Fiber Wi-Fi Plan,Scheduled monthly rule 'Airtel Fiber Wi-Fi Plan' (INR 999) processed.,1,2026-04-05T08:05:00
+45,3,31,,RECURRING_REMINDER,Recurring Posted: MTech AICTE Stipend,"Scheduled monthly rule 'MTech AICTE Stipend' (INR 12,400) processed.",1,2026-05-05T08:05:00
+46,3,32,,RECURRING_REMINDER,Recurring Posted: Pune Shared Flat Rent,"Scheduled monthly rule 'Pune Shared Flat Rent' (INR 8,000) processed.",1,2026-06-05T08:05:00
+47,4,33,,RECURRING_REMINDER,Recurring Posted: Jio Postpaid & Cloud Storage,Scheduled monthly rule 'Jio Postpaid & Cloud Storage' (INR 649) processed.,1,2026-07-05T08:05:00
+48,5,34,,RECURRING_REMINDER,Recurring Posted: OTT & Music Subscription,Scheduled monthly rule 'OTT & Music Subscription' (INR 499) processed.,1,2026-08-05T08:05:00
+49,6,35,,RECURRING_REMINDER,Recurring Posted: Bengaluru Cult Gym Quarterly,"Scheduled yearly rule 'Bengaluru Cult Gym Quarterly' (INR 3,600) processed.",0,2026-09-05T08:05:00
+50,7,36,,RECURRING_REMINDER,Recurring Posted: Weekly Metro Top-Up,Scheduled weekly rule 'Weekly Metro Top-Up' (INR 350) processed.,0,2026-10-05T08:05:00
+51,1,27,,RECURRING_REMINDER,Recurring Posted: Monthly Internship Stipend,"Scheduled monthly rule 'Monthly Internship Stipend' (INR 22,000) processed.",0,2026-11-05T08:05:00
+52,1,28,,RECURRING_REMINDER,Recurring Posted: Bengaluru PG Hostel Rent,"Scheduled monthly rule 'Bengaluru PG Hostel Rent' (INR 9,500) processed.",0,2026-01-05T08:05:00
+53,1,,,ACCOUNT,Welcome & Security Checkup,Your FinTrack account security settings and monthly summary preferences are up to date.,1,2026-12-01T09:00:00
+54,2,,,ACCOUNT,Monthly Financial Summary Ready,Your FinTrack account security settings and monthly summary preferences are up to date.,1,2026-12-01T09:00:00
+55,3,,,ACCOUNT,Welcome & Security Checkup,Your FinTrack account security settings and monthly summary preferences are up to date.,1,2026-12-01T09:00:00
+56,4,,,ACCOUNT,Monthly Financial Summary Ready,Your FinTrack account security settings and monthly summary preferences are up to date.,1,2026-12-01T09:00:00
+57,5,,,ACCOUNT,Welcome & Security Checkup,Your FinTrack account security settings and monthly summary preferences are up to date.,1,2026-12-01T09:00:00
+58,6,,,ACCOUNT,Monthly Financial Summary Ready,Your FinTrack account security settings and monthly summary preferences are up to date.,0,2026-12-01T09:00:00
+59,7,,,ACCOUNT,Welcome & Security Checkup,Your FinTrack account security settings and monthly summary preferences are up to date.,0,2026-12-01T09:00:00
+60,8,,,ACCOUNT,Monthly Financial Summary Ready,Your FinTrack account security settings and monthly summary preferences are up to date.,0,2026-12-01T09:00:00

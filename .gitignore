@@ -1,0 +1,22 @@
+# Virtual environments & secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# Python caches & pytest
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Office temporary lock files
+~$*.docx
+~$*.xlsx
+~$*.pptx
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+.vscode/

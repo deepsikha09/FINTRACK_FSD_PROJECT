@@ -1,0 +1,16 @@
+user_id,full_name,email,password_hash,role,is_active,preferred_currency,email_alerts_enabled,profile_image,reset_token_hash,created_at
+1,Aarav Sharma,aarav.sharma@fintrack.in,$2b$10$ODjfcRNL2EDLbdDZ1c5jAU2rjTbrNLwMtshF6PwKluYIFdlKdMwj6,USER,1,INR,1,/uploads/avatars/user_1.png,,2025-11-05T09:15:00
+2,Diya Nair,diya.nair@fintrack.in,$2b$10$uUvtaiJVfU7wicpHdEoziIbob/y6ShRfh2zucR/LGOTU2Ixw7gBOi,USER,1,INR,1,/uploads/avatars/user_2.png,,2025-11-12T11:30:00
+3,Rohan Kulkarni,rohan.kulkarni@fintrack.in,$2b$10$rOl3U6AhWNmZTvUAp.COuneHeKK.IQQ8Vh2bZnzv45PfcIrCdcAJH,USER,1,INR,1,/uploads/avatars/user_3.png,,2025-11-20T14:10:00
+4,Ananya Iyer,ananya.iyer@fintrack.in,$2b$10$dIEqJej.bQ8f80YMM3t207GMHzrNfYY5R2Xj7fJ4MGBLeV0.9bzHV,USER,1,INR,1,/uploads/avatars/user_4.png,,2025-12-02T10:05:00
+5,Vikram Deshmukh,vikram.deshmukh@fintrack.in,$2b$10$wAxh6k2.TYlbHHoHG9UHKXIIezPfFK1ohaoehyQm6oJB6MJbhQsIf,USER,1,INR,0,/uploads/avatars/user_5.png,,2025-12-18T16:45:00
+6,Priya Menon,priya.menon@fintrack.in,$2b$10$vkU4mBmNRhONTikarah.gGL2jFAqQhU42BOJTEvS3QFnuFtafNt0T,USER,1,INR,1,/uploads/avatars/user_6.png,,2026-01-04T08:50:00
+7,Kabir Joshi,kabir.joshi@fintrack.in,$2b$10$eUW0DWq0fiUNwE8cZ6sndcDYzqjIjszqDOhWhEN3so3OxYgF3AZu3,USER,1,USD,1,/uploads/avatars/user_7.png,,2026-01-19T12:20:00
+8,Sneha Chatterjee,sneha.chatterjee@fintrack.in,$2b$10$IqoPmn0pzlQY1wWmzAmka3p744b8VKkqLencZSDFf8J61Yx/zfSAN,USER,1,INR,1,/uploads/avatars/user_8.png,,2026-02-07T15:00:00
+9,Arjun Reddy,arjun.reddy@fintrack.in,$2b$10$2cW7GfP6R7o425U85hfj.ej4JkeiqoKRTdxTbI10q71Ha1xCw9Atm,USER,1,INR,1,/uploads/avatars/user_9.png,,2026-03-11T17:25:00
+10,Meera Krishnan,meera.krishnan@fintrack.in,$2b$10$x1c.ci3.DxrzV7QDyDK2R7XGhwpb6prwj1gK8CGscIFDfZCTeQ8Ob,USER,1,INR,0,/uploads/avatars/user_10.png,,2026-04-03T10:40:00
+11,Aditya Verma,aditya.verma@fintrack.in,$2b$10$7gvVOUnNDnwyZJfNmPFs2vIrB1.N3u6T3Wi973ipfLj5f7wrD/pX.,USER,0,INR,1,,,2026-05-14T13:15:00
+12,Kavya Patil,kavya.patil@fintrack.in,$2b$10$bthrjjBYKe0.e8.5CLlczfnv8s2qt6ingdPYoPXYb9jkMYlduWmBQ,USER,1,INR,1,,,2026-06-22T18:05:00
+13,Siddharth Rao,siddharth.rao@fintrack.in,$2b$10$jFGlQ.NBk894rXGg9OIz.JGTTmKfP1cw54m2nHMabhKUeWJUA058l,ADMIN,1,INR,1,,,2025-10-15T09:00:00
+14,Ishita Banerjee,ishita.banerjee@fintrack.in,$2b$10$Edkk6JdhZ2OcTiSJHVnk4P7mzi/4KF3pgDLdCiFW84jX3.L8s0qpN,ADMIN,1,INR,1,,,2025-10-18T09:30:00
+15,Harshavardhan Gupta,harsh.gupta@fintrack.in,$2b$10$Uq0/kzE6LogpOzA70GYu/4GaiQk4.PDeUnB0LcO7PT/li198f6SxY,ADMIN,1,INR,0,,,2025-10-20T10:00:00

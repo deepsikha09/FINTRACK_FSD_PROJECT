@@ -1,0 +1,21 @@
+category_id,user_id,category_name,category_type,is_default,created_at
+1,,Salary,INCOME,1,2025-10-15T09:05:00
+2,,Freelance & Consulting,INCOME,1,2025-10-15T09:05:00
+3,,Scholarship & Stipend,INCOME,1,2025-10-15T09:05:00
+4,,Family Allowance,INCOME,1,2025-10-15T09:05:00
+5,,Food & Dining,EXPENSE,1,2025-10-15T09:05:00
+6,,Hostel & Rent,EXPENSE,1,2025-10-15T09:05:00
+7,,Transport & Metro,EXPENSE,1,2025-10-15T09:05:00
+8,,Groceries,EXPENSE,1,2025-10-15T09:05:00
+9,,Utilities & Wi-Fi,EXPENSE,1,2025-10-15T09:05:00
+10,,Shopping,EXPENSE,1,2025-10-15T09:05:00
+11,,Healthcare,EXPENSE,1,2025-10-15T09:05:00
+12,,Entertainment,EXPENSE,1,2025-10-15T09:05:00
+13,1,Hostel Mess,EXPENSE,0,2026-01-10T11:00:00
+14,1,Bengaluru Metro Pass,EXPENSE,0,2026-01-10T11:00:00
+15,2,Kochi Filter Coffee & Snacks,EXPENSE,0,2026-01-10T11:00:00
+16,3,Pune Book Fair & Stationery,EXPENSE,0,2026-01-10T11:00:00
+17,4,Carnatic Music & Tutoring,INCOME,0,2026-01-10T11:00:00
+18,5,Jaipur Weekend Trips,EXPENSE,0,2026-01-10T11:00:00
+19,6,Gym & Badminton,EXPENSE,0,2026-01-10T11:00:00
+20,8,Kolkata Puja Gifting,EXPENSE,0,2026-01-10T11:00:00
